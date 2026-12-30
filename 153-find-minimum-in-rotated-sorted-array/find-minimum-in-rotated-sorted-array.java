@@ -1,15 +1,11 @@
 class Solution {
-    public int findMin(int[] arr) {
-        int left=0;
-        int right = arr.length-1;
-        while(left<right){
-            int mid = (left+right)/2;
-            if(arr[mid]>arr[right]){
-                left=mid+1;
-            }else{
-                right=mid;
-            }
+    public int findMin(int[] nums) {
+       int min = nums[0];
+       for(int i=1;i<nums.length;i++){
+        if(nums[i]<min){
+            min=nums[i];
         }
-        return arr[left];
+       }
+       return min;
     }
 }
